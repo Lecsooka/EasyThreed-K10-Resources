@@ -12,6 +12,10 @@ This project records the search, the Cura experiments and the checks used to inv
 
 **[Build the local gallery from your own collection](docs/gallery.md)** for English titles, thumbnails, drag-to-rotate 3D, a height slider and verified G-code downloads. The public index has the same English names without model assets. The illustrated edition stays on your computer.
 
+![Offline catalog index preview](docs/catalog-preview.png)
+
+*Offline index preview. The illustrated gallery is generated locally from your own collection.*
+
 ## Start here
 
 | If you want to… | Read or open |
