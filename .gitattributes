@@ -1,0 +1,3 @@
+* text=auto eol=lf
+*.curaprofile binary
+*.gcode binary

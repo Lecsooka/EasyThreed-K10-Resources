@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'">
+<title>K10 / Toy123D archive index</title><link rel="stylesheet" href="style.css">
+<main>
+<header><strong>K10 &nbsp; / &nbsp; COMMUNITY ARCHIVE</strong><span>Offline edition</span></header>
+<h1 id="heading">Toy123D file index</h1>
+<p>Find an original file by its SHA-256, folder or topic. Each row represents one archive entry. Some are duplicates or parts of a set.</p>
+<aside><b>Static analysis only.</b> Modified A and B refer to separate experimental copies. Their originals exceed the nominal Y limit. No collection print was confirmed.</aside>
+<section><label>Search<input id="query" type="search" placeholder="Name, ID, folder or hash"></label>
+<label>Classification<select id="status"><option value="">All statuses</option></select></label>
+<label>Topic<select id="topic"><option value="">All topics</option></select></label>
+<label>Y150 group<select id="group"><option value="">All entries</option></select></label></section>
+<div class="line"><label>Order by <select id="sort"><option value="id">Archive ID</option><option value="name">Name A–Z</option><option value="grams">Least PLA</option><option value="minutes">Shortest time</option></select></label><label><input id="uncertain" type="checkbox"> Uncertain object only</label><label><input id="available" type="checkbox"> With save button</label><label><input id="unique" type="checkbox"> Hide duplicates</label><label><input id="light" type="checkbox"> Up to 5 g</label><button id="reset">Reset</button></div>
+<p id="note">For pictures, 3D views and saving, build a private gallery from your files using the guide in docs/tools.md. This public index contains no print data.</p>
+<div class="line"><b id="total" aria-live="polite"></b><div><button id="prev">Previous</button> <button id="next">Next</button></div></div>
+<div id="items"></div><noscript>Open data/inventory.csv to view the same records without scripts.</noscript>
+</main>
+<dialog id="viewer" aria-labelledby="shapeTitle">
+<div class="line"><strong id="shapeTitle"></strong><button id="closeModel">Close</button></div>
+<small id="shapeFile"></small><canvas id="model" width="740" height="510"></canvas>
+<div class="line"><button id="homeView">Reset</button><button id="topView">Top</button><button id="frontView">Front</button><button id="sideView">Side</button><button id="zoomOut">−</button><button id="zoomIn">+</button></div>
+<label>Height cut <input id="cut" type="range" min="1" max="100" value="100"></label>
+<p id="shapeInfo"></p><small>Drag to rotate. Scroll to zoom. Approximate path view without raft or supports.</small>
+</dialog><script src="inventory.js"></script><script src="catalog.js"></script><script src="viewer.js"></script></html>
